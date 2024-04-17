@@ -1,0 +1,3 @@
+- hazards damage repairing player
+- fire spreads in room over time
+- full fire can spread to other rooms
